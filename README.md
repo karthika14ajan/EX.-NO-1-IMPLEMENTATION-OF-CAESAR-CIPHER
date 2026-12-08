@@ -16,13 +16,13 @@ STEP-4: Else subtract the key from the plain text.
 STEP-5: Display the cipher text obtained above.
 
 ## PROGRAM:
+   
+    #include <stdio.h>
+    #include <string.h>
+    #include <ctype.h>
 
-#include <stdio.h>
-#include <string.h>
-#include <ctype.h>
-
-int main()
-{
+    int main()
+    {
     char plain[100], cipher[100];
     int key, i, length;
 
@@ -80,7 +80,8 @@ int main()
     plain[length] = '\0';
 
     return 0;
-}
+    }
+
 
 ## OUTPUT:
 <img width="597" height="807" alt="image" src="https://github.com/user-attachments/assets/3549d237-3d7f-46fa-afc7-4df8512537f7" />
